@@ -92,6 +92,6 @@ Le contenu métier appartient à SAS Colombier Nicolas. Le thème est [Hugo Scro
 
 ## Proposition de refonte
 
-La branche de proposition utilise `layouts/index.html` pour la page d'accueil et `static/css/refonte.css` pour son identité visuelle. Les photos de la galerie sont des copies WebP optimisées des images existantes. Les autres contenus et le thème Hugo sont conservés dans le dépôt. La page affiche les coordonnées existantes et propose un lien e-mail direct, sans formulaire serveur.
+La branche de proposition utilise `layouts/index.html` pour la page d'accueil et `static/css/refonte.css` pour son identité visuelle. Les photos de la galerie sont des copies WebP optimisées des images existantes. Les autres contenus et le thème Hugo sont conservés dans le dépôt. La page affiche les coordonnées existantes et un formulaire qui prépare un e-mail dans la messagerie du visiteur ; il ne transmet aucune donnée à un serveur.
 
 Pour prévisualiser : `hugo server --baseURL http://localhost:1313/`. Vérifier les coordonnées, les photos et leurs droits avec Nicolas avant publication. Le workflow Pages ne publie automatiquement que la branche `main`.
