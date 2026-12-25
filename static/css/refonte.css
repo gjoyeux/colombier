@@ -28,3 +28,29 @@
 .contact-form .form-hint{margin:14px 0 0}
 @media(max-width:800px){.contact-grid{grid-template-columns:1fr;gap:36px}.contact-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}.contact-details>div:last-child{grid-column:1/-1}}
 @media(max-width:560px){.form-grid{grid-template-columns:1fr;gap:16px}.form-full{grid-column:auto}.contact-details{grid-template-columns:1fr}.contact-details>div:last-child{grid-column:auto}.contact-card{border-radius:14px}.contact-form button{width:100%;display:flex;justify-content:space-between;align-items:center}}
+
+/* Identité et navigation : logo d’origine sur blanc, contact facile à atteindre. */
+.header{height:auto;min-height:92px;background:#fff}
+.header-inner{min-height:92px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:clamp(16px,2.4vw,36px);align-items:center}
+.brand{min-width:0}
+.brand-logo{width:100px;height:60px;background:#fff;border-radius:0;filter:drop-shadow(0 1px 1px rgba(29,52,72,.5))}
+.header nav{margin:0;align-items:center;gap:clamp(16px,2vw,32px)}
+.header-phone{margin:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.hero h1 em,.about h2 em{color:#a6d4f1}
+.intro h2 em,.projects h2 em,.contact h2 em{color:#326d98}
+a:focus-visible,button:focus-visible{outline:3px solid #2f80ba;outline-offset:3px}
+.contact-form noscript p{font-size:13px;color:var(--ink);margin:14px 0}
+@media(max-width:800px){
+ .header-inner{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:12px 0}
+ .header nav{order:initial;grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;width:100%;padding:8px 0 2px}
+ .header-phone{grid-column:2;grid-row:1;align-self:center}
+ .brand{grid-column:1;grid-row:1}
+}
+@media(max-width:480px){
+ .brand-logo{width:65px;height:48px}
+ .brand{gap:7px;font-size:12px;letter-spacing:.04em}
+ .brand small{font-size:7px;letter-spacing:.04em}
+ .header-phone{font-size:11px;padding:10px 8px}
+ .header-phone span{display:none}
+}
+@media(max-width:350px){.brand-logo{width:54px}.brand{font-size:11px}.brand small{font-size:6px}.header-phone{font-size:10px;padding:9px 6px}}
