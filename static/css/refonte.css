@@ -54,3 +54,18 @@ a:focus-visible,button:focus-visible{outline:3px solid #2f80ba;outline-offset:3p
  .header-phone span{display:none}
 }
 @media(max-width:350px){.brand-logo{width:54px}.brand{font-size:11px}.brand small{font-size:6px}.header-phone{font-size:10px;padding:9px 6px}}
+
+/* Un chantier : vues avant, après et détail, sans déformation des images. */
+.project-feature{margin:0 0 64px}
+.project-feature-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 0 22px}
+.project-feature-heading h3,.other-projects-title{font:400 clamp(25px,3vw,34px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:12px 0 0}
+.project-feature-heading>p{color:var(--muted);max-width:290px;margin:0 0 4px;font-size:15px}
+.before-after-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.before-after-grid figure{margin:0;min-width:0;background:#fff;border:1px solid #d5e0e7;border-radius:12px;overflow:hidden}
+.project-photo{aspect-ratio:4/3;overflow:hidden;background:#dce7ed}
+.project-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+.before-after-grid figcaption{display:flex;align-items:center;gap:11px;padding:15px;font-size:13px;font-weight:600;line-height:1.35;color:#243f52}
+.project-badge{flex:none;padding:5px 9px;border-radius:4px;background:#dbeaf3;color:#235379;font-size:10px;font-weight:700;letter-spacing:.1em}
+.other-projects-title{margin:0 0 24px}
+@media(max-width:800px){.project-feature-heading{display:block}.project-feature-heading>p{margin-top:12px}.before-after-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.before-after-grid figure:last-child{grid-column:1/-1}.before-after-grid figure:last-child .project-photo{aspect-ratio:2/1}}
+@media(max-width:560px){.before-after-grid{grid-template-columns:1fr;gap:16px}.before-after-grid figure:last-child{grid-column:auto}.before-after-grid figure:last-child .project-photo{aspect-ratio:4/3}.project-feature{margin-bottom:48px}}
